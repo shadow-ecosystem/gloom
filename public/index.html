@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gloom</title>
+    <meta
+      name="description"
+      content="A new venture under the Shadow Ecosystem. Enter your email and we’ll let you know when Gloom launches."
+    />
+    <meta property="og:title" content="Gloom" />
+    <meta
+      property="og:description"
+      content="A new venture under the Shadow Ecosystem. Enter your email and we’ll let you know when Gloom launches."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Product+Sans:400,700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="m3-theme-light">
+    <main class="page-shell">
+      <section class="coming-soon-banner" aria-labelledby="gloom-heading">
+        <div class="banner-body">
+          <div class="brand-lockup">
+            <svg
+              class="brand-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <rect width="24" height="24" rx="6" ry="6" fill="#000000" />
+              <path
+                d="M 10.34 4.94 A 7.4 7.4 0 1 0 19.06 13.66 A 6.2 6.2 0 0 1 10.34 4.94 Z"
+                fill="#ffffff"
+              />
+            </svg>
+            <span class="brand-wordmark">Gloom</span>
+          </div>
+
+          <div class="banner-copy">
+            <h1 id="gloom-heading" class="banner-title">Coming soon</h1>
+            <p class="banner-description">
+              A new venture under the Shadow Ecosystem. Enter your email and we’ll let you know when
+              Gloom launches.
+            </p>
+          </div>
+
+          <div class="banner-notify">
+            <form id="notify-form" class="notify-form" novalidate>
+              <label for="notify-email" class="sr-only">Email address</label>
+              <input
+                id="notify-email"
+                name="email"
+                type="email"
+                class="notify-input"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+              />
+              <input
+                type="text"
+                name="website"
+                class="hp-field"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+              <button type="submit" class="notify-submit-btn">
+                <span>Notify me</span>
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+              </button>
+            </form>
+            <p id="notify-feedback" class="notify-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="banner-visual">
+          <div class="visual-stage" aria-hidden="true">
+            <div class="visual-emblem">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="72"
+                height="72"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <rect width="24" height="24" rx="6" ry="6" fill="#ffffff" />
+                <path
+                  d="M 10.34 4.94 A 7.4 7.4 0 1 0 19.06 13.66 A 6.2 6.2 0 0 1 10.34 4.94 Z"
+                  fill="#000000"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <a
+            href="https://www.shadow.com.bd"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="shadow-link"
+          >
+            <span>Shadow Ecosystem</span>
+            <span class="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="micro-footer">
+        <p class="copyright">© 2026 Shadow Ecosystem Limited.</p>
+        <div class="legal-links">
+          <a
+            href="https://www.shadow.com.bd"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="legal-link"
+          >
+            Shadow
+          </a>
+          <a
+            href="https://www.shadow.com.bd/privacy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="legal-link"
+          >
+            Privacy
+          </a>
+          <a
+            href="https://www.shadow.com.bd/terms"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="legal-link"
+          >
+            Terms
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

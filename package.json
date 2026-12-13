@@ -1,0 +1,12 @@
+{
+  "name": "gloom-coming-soon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "export": "node scripts/export-csv.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  }
+}
