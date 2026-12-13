@@ -4,17 +4,18 @@ import http from 'node:http';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
-import { CSV_HEADER, escapeCsvField, formatSubscribersCsv } from './scripts/export-csv.mjs';
+import { CSV_HEADER, escapeCsvField, formatSubscribersCsv } from './export-csv.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
 
 const HOST = process.env.HOST || '127.0.0.1';
 const PORT = Number(process.env.PORT) || 4173;
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 
-const DATA_DIR = path.join(__dirname, 'data');
-const PUBLIC_DIR = path.join(__dirname, 'public');
+const DATA_DIR = path.join(ROOT_DIR, 'data');
+const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
 const DB_PATH = path.join(DATA_DIR, 'waitlist.db');
 const CSV_PATH = path.join(DATA_DIR, 'subscribers.csv');
 
